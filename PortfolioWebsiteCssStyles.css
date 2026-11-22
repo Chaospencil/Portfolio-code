@@ -1,7 +1,7 @@
 body {
     background-color: #C7ECFF;
     display: block;
-    width: 80%;
+    width: 100%;
     color: rgb(124, 206, 242);
 }
 
@@ -67,8 +67,11 @@ div {
     margin:100
  }
  .hero-image {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("TheFall.png");
+  /* background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("assets/TheFall.png"); */
   height: 30%;
+  width: 100%;
+  margin: 0px;
+  padding: 0px;
   background-position: center;
   background-repeat: no-repeat;
   background-size: auto;
