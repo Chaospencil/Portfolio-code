@@ -2,6 +2,7 @@ body {
     background-color: #C7ECFF;
     display: block;
     width: 80%;
+    color: rgb(124, 206, 242);
 }
 
 h1 {
@@ -16,9 +17,7 @@ h2 {
     ;
     color: rgb(149, 202, 255);   
 }
-p {
-    color: rgb(124, 206, 242);
-}
+
 
 a {
     color: rgb(255, 255, 255)
