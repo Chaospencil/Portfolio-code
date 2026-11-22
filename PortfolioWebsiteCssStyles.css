@@ -5,6 +5,11 @@ body {
     color: rgb(124, 206, 242);
 }
 
+title {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+    color: #0C0E53;
+}
 h1 {
     font-family: "Lucida Console";
     Font-size: 40
