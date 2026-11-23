@@ -1,5 +1,5 @@
 body {
-    background-color: #C7ECFF;
+    background-color: #0C0E53;
     display: block;
     width: 100%;
     color: rgb(124, 206, 242);
@@ -8,13 +8,13 @@ body {
 title {
     font-family: 'Times New Roman', Times, serif;
     font-size: xx-large;
-    color: #0C0E53;
+    color: #C7ECFF;
 }
 h1 {
     font-family: "Lucida Console";
     font-size: xx-large;
     ;
-    color: #0C0E53;
+    color: #C7ECFF;
 }
 h2 {
     font-family: Rockwell;
