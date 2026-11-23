@@ -7,25 +7,26 @@ body {
 
 title {
     font-family: 'Times New Roman', Times, serif;
-    font-size: large;
+    font-size: xx-large;
     color: #0C0E53;
 }
 h1 {
     font-family: "Lucida Console";
-    Font-size: 40
+    font-size: xx-large;
     ;
     color: #0C0E53;
 }
 h2 {
     font-family: Rockwell;
-    Font-size: 15
-    ;
+    font-size: x-large;
+
     color: rgb(149, 202, 255);   
 }
 
 
 a {
-    color: rgb(255, 255, 255)
+    color: rgb(255, 255, 255);
+    font-size: large;
 }
 
 footer {
@@ -38,6 +39,7 @@ img {
 
 div {
     color: rgb(0, 0, 0);
+    font-size: large;
 }
 
 
