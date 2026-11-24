@@ -3,7 +3,7 @@
 }
 
 body {
-    background-color: #0C0E53;
+    background-color: #B8DED7;
     display: block;
     height: 100%;
     color: rgb(124, 206, 242);
@@ -12,13 +12,13 @@ body {
 title {
     font-family: 'Times New Roman', Times, serif;
     font-size: xx-large;
-    color: #00aaff;
+    color: #1C8C80;
 }
 h1 {
     font-family: "Lucida Console";
     font-size: xx-large;
     ;
-    color: #00aaff;
+    color: #1C8C80;
 }
 h2 {
     font-family: Rockwell;
@@ -74,6 +74,32 @@ h3{
   content: "";
   display: table;
   clear: both;
+}
+
+#navbar {
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+#navbar a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+}
+
+#navbar a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+#navbar a.active {
+  background-color: #04AA6D;
+  color: white;
 }
 
 .content {
