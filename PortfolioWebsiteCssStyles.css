@@ -132,7 +132,8 @@ img {
     align-self: center;
     border-radius: 4px;
     padding: 5px;
-    width: 150px;
+    width: 400px;
+    height: 330px;
 }
 
 img:hover {
@@ -143,6 +144,7 @@ img:hover {
 div {
     color: rgb(0, 0, 0);
     font-size: large;
+    word-wrap: break-word;
 }
 
 
