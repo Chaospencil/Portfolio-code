@@ -146,8 +146,9 @@ h3{
 }
 
 a {
-    color: #80F3B2;
-    font-size: large;
+    color: #1900ff;
+    font-family: 'Archivo SBI', serif;
+    font-size: x-large;
 }
 
 footer {
