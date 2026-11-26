@@ -59,6 +59,12 @@ h3{
     font-size: medium;
 }
 
+p {
+  font-family: 'Archivo SBI', sans-serif;
+  font-size: medium;
+  color: #003945;
+}
+
 .responsive {
   width: 100%;
   height: auto;
