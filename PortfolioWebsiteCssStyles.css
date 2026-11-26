@@ -6,6 +6,23 @@
   font-display: swap;
 }
 
+@font-face {
+    font-family: 'Archivo SB';
+    src: url('fonts/Archivo-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Archivo SBI';
+    src: url('fonts/Archivo-SemiBoldItalic.woff2') format('woff2');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+
 *{
     box-sizing: border-box;
 }
@@ -18,18 +35,19 @@ body {
 }
 
 title {
-    font-family: 'Times New Roman', Times, serif;
+    font-family: "days-one", serif;
     font-size: xx-large;
     color: #1C8C80;
 }
 h1 {
-    font-family: "Lucida Console";
-    font-size: xx-large;
+    font-family: "days-one", serif;
+    font-size: 70px;
     ;
     color: #1C8C80;
+    
 }
 h2 {
-    font-family: Rockwell;
+    font-family: "Archivo SB", serif;
     font-size: x-large;
 
     color: rgb(0, 128, 255);   
@@ -37,7 +55,7 @@ h2 {
 
 h3{
     color: #0008ff;
-    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Archivo SBI', serif;
     font-size: medium;
 }
 
