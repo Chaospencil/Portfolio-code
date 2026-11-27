@@ -84,9 +84,7 @@ p {
 }
 
 .column {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+ 
   margin-top: 20px;
   width: 25%;
 }
@@ -99,6 +97,11 @@ p {
 .right-column {
     height: 40%;
      /*  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(""); */
+}
+.row {
+   display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .row > .column { 
