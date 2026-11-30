@@ -58,6 +58,12 @@ p {
   color: #bcffe3;
 }
 
+footer {
+  font-family: 'days-one';
+  font-size: medium;
+  color: #00b8d3;
+}
+
 div.main-content {
   display: flex;
   flex-wrap: wrap;
@@ -180,9 +186,6 @@ a {
     font-size: xx-large;
 }
 
-footer {
-    color: aliceblue
-}
 
 img {
     align-self: center;
