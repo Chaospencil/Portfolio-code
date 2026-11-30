@@ -69,6 +69,12 @@ div.main-content {
   background-image: url(assets/PhotoFrameAsset.png);
 }
 
+#feature-small {
+  margin-left:50px;
+  width: 200px;
+  height: 400px;
+}
+
 .responsive {
   width: 100%;
   height: auto;
