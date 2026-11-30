@@ -23,9 +23,6 @@
 }
 
 
-*{
-    box-sizing: border-box;
-}
 
 body {
     background-color: #1b2550;
@@ -34,11 +31,7 @@ body {
     color: rgb(124, 206, 242);
 }
 
-title {
-    font-family: "days-one", serif;
-    font-size: xx-large;
-    color: #00b8d3;
-}
+
 h1 {
     font-family: "days-one", serif;
     font-size: 70px;
@@ -63,6 +56,11 @@ p {
   font-family: 'Archivo SB', sans-serif;
   font-size: large;
   color: #bcffe3;
+}
+
+div.main-content {
+  display: flex;
+  flex-wrap: wrap;
 }
 
 .responsive {
