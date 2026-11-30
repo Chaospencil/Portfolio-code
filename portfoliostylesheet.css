@@ -63,6 +63,12 @@ div.main-content {
   flex-wrap: wrap;
 }
 
+#photo-frame {
+  width: 300px;
+  height: 400px;
+  background-image: url(assets/PhotoFrameAsset.png);
+}
+
 .responsive {
   width: 100%;
   height: auto;
