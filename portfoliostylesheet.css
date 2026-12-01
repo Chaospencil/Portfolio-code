@@ -30,7 +30,7 @@ body {
     background-color: #1b2550;
     display: block;
     height: 100%;
-    margin: 0;
+    margin: 5px;
     color: rgb(124, 206, 242);
 }
 
@@ -207,8 +207,7 @@ img {
     align-self: center;
     border-radius: 4px;
     padding: 5px;
-    width: 400px;
-    height: 330px;
+    
 }
 
 img:hover {
